@@ -4,7 +4,6 @@
 **Tim**: Satria Ariya Prathama, Ananta Rizqi Fadhlurrohman, Muhammad Rasikh Zakki Aufa, Muhammad Dhiyauddin Nur, Alfin Farrel Gennaro | **Tanggal**: 22-10-2026 | **Versi**: v1.0
 **Template**: TPL-01
 
-> **Petunjuk**: Hapus teks dalam `[...]` dan huruf miring setelah diisi.
 > Worksheet terkait: WS03, WS04
 
 ---
@@ -53,4 +52,4 @@
 
 ---
 
-**Status**: ☑️ Draf → ⬜ Review Tim → ⬜ Validasi Pemilik → ⬜ Final (Gate 1)
+**Status**: ⬜ Draf → ⬜ Review Tim → ⬜ Validasi Pemilik → ☑️ Final (Gate 1)
