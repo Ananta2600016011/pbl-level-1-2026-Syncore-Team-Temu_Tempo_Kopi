@@ -67,8 +67,6 @@ Saring umpan balik di atas menggunakan 3 Dimensi Kelayakan O'Brien (Operasional,
 * [x] Diagram flowchart dan pseudocode pada D2 (TPL-02) telah direvisi.
 * [x] Tim penilai memberikan rating profesional pada TPL-09 (Meeting & Assessment Log).
 
-```text
 Tanggal Pengesahan: 05 November 2026
-Tanda Tangan Phase Lead 4 (Design): Satria Ariya Prathama
+Tanda Tangan Phase Lead 4 (Design): [Lihat Tanda Tangan Digital](../../assets/tanda_tangan/tanda_tangan_satria.jpg)
 Tanda Tangan Dosen Pembimbing / Coach: Imam Azhari, S.Si., M.Cs.
-```
