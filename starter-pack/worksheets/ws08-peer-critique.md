@@ -55,7 +55,7 @@ Saring umpan balik di atas menggunakan 3 Dimensi Kelayakan O'Brien (Operasional,
 
 | ID Masukan | Catatan Umpan Balik Diterima | Status (Diterima / Ditolak) | Alasan Pertimbangan Kelayakan (O'Brien) | Rencana Tindak Lanjut Revisi |
 | :---: | :--- | :---: | :--- | :--- |
-| **CR-01** | Pada Function 2 (Pencatatan Kas & Prive), berikan notifikasi peringatan jika nominal penarikan Prive melebihi saldo kas fisik riil yang ada di laci kasir. | **DITOLAK** | Teknis & Operasional: Waktu penyelesaian PBL sudah mepet sehingga penambahan validasi baru berisiko menghambat jadwal pengerjaan. | Mempertahankan desain Function 2 saat ini tanpa fitur notifikasi peringatan saldo kas. |
+| **CR-01** | Pada Function 2 (Pencatatan Kas & Prive), berikan notifikasi peringatan jika nominal penarikan Prive melebihi saldo kas fisik riil yang ada di laci kasir. | **DITOLAK** | Teknis & Operasional: Waktu penyelesaian PBL sudah mepet sehingga penambahan validasi baru berisiko menghambat jadwal pengerjaan tetapi kami terima sebagai insight dalam proyek selanjutnya. | Mempertahankan desain Function 2 saat ini tanpa fitur notifikasi peringatan saldo kas. |
 
 ---
 
